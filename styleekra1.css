@@ -1,0 +1,9 @@
+body {
+    background-color:rgb(87, 65, 65);
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: centter;
+    height: 50px;
+}
